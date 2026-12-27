@@ -73,6 +73,15 @@ Shared Odoo services behind the company's mobile apps.
 
 **Role:** Main contributor · **Stack:** Odoo 19 · Python · REST API
 
+#### 🤝 CRM & Customer Visits
+Connects field visits with customers, tasks and invoices in Odoo CRM.
+
+- Activity types, visit outcomes and last customer activity
+- Customer visit tasks linked to locations and invoices
+- Contributed to a weekly visit planner with a calendar view
+
+**Role:** Main contributor · **Stack:** Odoo 19 · Python · XML
+
 #### 🎟️ Event Registration
 Customizes Odoo Events for registration and entry.
 
@@ -81,6 +90,14 @@ Customizes Odoo Events for registration and entry.
 - API for event data
 
 **Role:** Contributor · **Stack:** Odoo 19 · Python · XML
+
+#### 🧾 Custom Quotations
+Branded sales quotations for Odoo Sales.
+
+- Custom PDF templates built with QWeb
+- Extra quotation lines and tables on sales orders
+
+**Role:** Contributor · **Stack:** Odoo 19 · Python · XML · QWeb
 
 > Built with my team at Nyota Studio. The source code is private, so these are general descriptions.
 
