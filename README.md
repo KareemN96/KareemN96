@@ -109,4 +109,4 @@ Branded sales quotations for Odoo Sales.
 A Claude Code skill with safety rules for AI agents. **Stack:** Python
 
 #### 🌦️ [Weather-App](https://github.com/KareemN96/Weather-App)
-A weather app that uses a weather API. **Stack:** HTML · CSS · Bootstrap · JavaScript
+Weather app built with HTML, CSS, Bootstrap, JavaScript and a weather API
